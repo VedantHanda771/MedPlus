@@ -116,7 +116,7 @@ const Footer: FC = () => {
             <h3>Main Pages</h3>
             <ul>
               <li>
-                <Link to="/">Home</Link>
+                <Link to="/">Overview</Link>
               </li>
               <li>
                 <Link to="/about">About</Link>

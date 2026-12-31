@@ -51,7 +51,7 @@ function App() {
   }
 
   const navItems = [
-    { label: "Home", path: "/" },
+    { label: "Overview", path: "/" },
     { label: "Doctors", path: "/doctors" },
     { label: "About", path: "/about" },
   ];
